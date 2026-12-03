@@ -21,6 +21,7 @@
     ./lazygit.nix
     ./ripgrep.nix
     ./starship.nix
+    ./carapace.nix
     ./asciinema.nix
     ./nix-index.nix
     ./difftastic.nix
