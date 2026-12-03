@@ -12,6 +12,8 @@
     nix-darwin.url = "https://flakehub.com/f/nix-darwin/nix-darwin/0.1";
     nix-darwin.inputs.nixpkgs.follows = "nixpkgs";
 
+    determinate.url = "https://flakehub.com/f/DeterminateSystems/determinate/3";
+
     home-manager.url = "https://flakehub.com/f/nix-community/home-manager/0.1";
     home-manager.inputs.nixpkgs.follows = "nixpkgs";
 
