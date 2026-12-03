@@ -3,8 +3,8 @@
   system.primaryUser = "frectonz";
 
   # machine name shown in the terminal prompt, AirDrop, and Sharing
-  networking.hostName = "maxwell";
-  networking.computerName = "maxwell";
+  networking.hostName = "newton";
+  networking.computerName = "newton";
 
   # let sudo accept a fingerprint instead of a password
   security.pam.services.sudo_local.touchIdAuth = true;
