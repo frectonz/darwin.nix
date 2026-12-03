@@ -2,7 +2,7 @@
 {
   programs.atuin = {
     enable = true;
-    enableFishIntegration = true;
+    enableNushellIntegration = true;
     # 18.24.4 fails its tests; use cached 18.24.2 until nixpkgs fixes it.
     package = pkgs.symlinkJoin {
       name = "atuin-18.24.2";

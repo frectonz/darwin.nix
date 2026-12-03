@@ -1,0 +1,52 @@
+{
+  programs.nushell = {
+    enable = true;
+    loadSessionVariables = true;
+    settings.show_banner = false;
+    shellAliases = {
+      ls = "lsd --group-directories-first -al";
+      cp = "cp -i";
+      mv = "mv -i";
+      rm = "rm -i";
+      cat = "bat";
+      df = "duf";
+      nix-shell = "nix-shell --command nu";
+
+      lg = "lazygit";
+      addall = "git add .";
+      branches = "git branch";
+      commit = "git commit -m";
+      remotes = "git remote";
+      clone = "git clone";
+      pull = "git pull origin";
+      push = "git push origin";
+      pushup = "git push -u origin main";
+      stat = "git status";
+
+      dev = "nix develop -c nu";
+      rebuild = "sudo darwin-rebuild switch --flake .";
+    };
+    extraEnv = ''
+      $env.PATH = (
+        $env.PATH
+        | split row (char esep)
+        | prepend [
+          $"($env.HOME)/.local/bin"
+          $"($env.HOME)/.nix-profile/bin"
+          $"/etc/profiles/per-user/($env.USER)/bin"
+          "/run/current-system/sw/bin"
+          "/nix/var/nix/profiles/default/bin"
+          "/usr/local/bin"
+        ]
+        | uniq
+      )
+    '';
+    extraConfig = ''
+      def --env work [] {
+        let dir = (workspace | str trim)
+        if ($dir | is-not-empty) { cd $dir }
+      }
+    '';
+    extraLogin = "gpgconf --launch gpg-agent";
+  };
+}

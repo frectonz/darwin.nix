@@ -2,7 +2,7 @@
   programs.zellij = {
     enable = true;
     settings = {
-      default_shell = "fish";
+      default_shell = "nu";
     };
   };
 }

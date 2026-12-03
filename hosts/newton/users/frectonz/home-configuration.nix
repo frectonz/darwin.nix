@@ -10,7 +10,7 @@
     ./gpg.nix
     ./lsd.nix
     ./btop.nix
-    ./fish.nix
+    ./nushell.nix
     ./htop.nix
     ./pass.nix
     ./atuin.nix

@@ -13,7 +13,7 @@ in
 {
   programs.starship = {
     enable = true;
-    enableFishIntegration = true;
+    enableNushellIntegration = true;
     extraPackages = [ pkgs.jj-starship ];
     settings = {
       custom.jj.when = "${jjDetect}";

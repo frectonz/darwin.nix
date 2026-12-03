@@ -3,9 +3,9 @@
   users.users.frectonz = {
     name = "frectonz";
     home = "/Users/frectonz";
-    shell = pkgs.fish;
+    shell = pkgs.nushell;
   };
 
-  programs.fish.enable = true;
-  environment.shells = [ pkgs.fish ];
+  environment.shells = [ pkgs.nushell ];
+  environment.systemPackages = [ pkgs.nushell ];
 }
