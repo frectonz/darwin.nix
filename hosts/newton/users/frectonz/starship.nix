@@ -16,6 +16,7 @@ in
     enableNushellIntegration = true;
     extraPackages = [ pkgs.jj-starship ];
     settings = {
+      jobs.disabled = true;
       custom.jj.when = "${jjDetect}";
       custom.jj.command = "jj-starship";
       custom.jj.format = "$output ";
