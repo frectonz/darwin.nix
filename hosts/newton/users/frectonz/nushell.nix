@@ -32,6 +32,7 @@
         | split row (char esep)
         | prepend [
           $"($env.HOME)/.local/bin"
+          $"($env.HOME)/.cargo/bin"
           $"($env.HOME)/.nix-profile/bin"
           $"/etc/profiles/per-user/($env.USER)/bin"
           "/run/current-system/sw/bin"
