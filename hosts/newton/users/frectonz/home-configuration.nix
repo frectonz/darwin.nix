@@ -19,6 +19,7 @@
     ./nixvim.nix
     ./zellij.nix
     ./lazygit.nix
+    ./ghostty.nix
     ./ripgrep.nix
     ./starship.nix
     ./carapace.nix
