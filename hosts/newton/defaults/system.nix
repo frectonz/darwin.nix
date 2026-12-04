@@ -16,5 +16,8 @@
     NSGlobalDomain.AppleInterfaceStyleSwitchesAutomatically = true;
     # no gap between windows when tiling them to the screen edges
     WindowManager.EnableTiledWindowMargins = false;
+    # Stage Manager shows each window on its own instead of grouping by app,
+    # so separate browser profiles get separate stages
+    WindowManager.AppWindowGroupingBehavior = false;
   };
 }
