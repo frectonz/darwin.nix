@@ -18,6 +18,7 @@
     ./direnv.nix
     ./nixvim.nix
     ./zellij.nix
+    ./playwright.nix
     ./lazygit.nix
     ./ghostty.nix
     ./ripgrep.nix
