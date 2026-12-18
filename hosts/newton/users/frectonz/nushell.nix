@@ -41,6 +41,9 @@
         ]
         | uniq
       )
+      if "REX_BIN_DIR" in $env {
+        $env.PATH = ($env.PATH | prepend $env.REX_BIN_DIR | uniq)
+      }
     '';
     extraConfig = ''
       def --env work [] {
