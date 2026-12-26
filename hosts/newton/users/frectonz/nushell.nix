@@ -4,7 +4,6 @@
     loadSessionVariables = true;
     settings.show_banner = false;
     shellAliases = {
-      ls = "lsd --group-directories-first -al";
       cp = "cp -i";
       mv = "mv -i";
       rm = "rm -i";
