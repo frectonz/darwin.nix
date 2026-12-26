@@ -33,6 +33,7 @@
     duf
     wget
     curl
+    clang
     ffmpeg
     openssh
     workspace
