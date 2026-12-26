@@ -27,14 +27,14 @@
     ./asciinema.nix
     ./nix-index.nix
     ./difftastic.nix
-    ./ca-certificates.nix
   ];
 
   home.packages = with pkgs; [
     duf
     wget
-    openssh
+    curl
     ffmpeg
+    openssh
     workspace
     mekuteriya
     mole-cleaner
