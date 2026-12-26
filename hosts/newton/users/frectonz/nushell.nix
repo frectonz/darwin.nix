@@ -1,3 +1,4 @@
+{ pkgs, ... }:
 {
   programs.nushell = {
     enable = true;
@@ -32,6 +33,7 @@
         | prepend [
           $"($env.HOME)/.local/bin"
           $"($env.HOME)/.cargo/bin"
+          $"($env.HOME)/.blood/bin"
           $"($env.HOME)/.nix-profile/bin"
           $"/etc/profiles/per-user/($env.USER)/bin"
           "/run/current-system/sw/bin"
@@ -48,6 +50,11 @@
       def --env work [] {
         let dir = (workspace | str trim)
         if ($dir | is-not-empty) { cd $dir }
+      }
+
+      # Without SDKROOT, blood calls the xcrun shim, which opens the Command Line Tools prompt.
+      def --wrapped blood [...args] {
+        with-env { SDKROOT: "${pkgs.apple-sdk.sdkroot}" } { ^blood ...$args }
       }
     '';
     extraLogin = "gpgconf --launch gpg-agent";
